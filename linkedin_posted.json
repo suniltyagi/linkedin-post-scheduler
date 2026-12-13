@@ -216,6 +216,13 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7537436664571273216/",
    "posted_at_ist": "2026-12-12T14:12:20+05:30",
    "image": "urn:li:image:D5610AQGaLMhEklcH8A"
+  },
+  "O6": {
+   "status": "posted",
+   "urn": "urn:li:share:7537874557072883713",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7537874557072883713/",
+   "posted_at_ist": "2026-12-13T19:12:21+05:30",
+   "image": "urn:li:image:D5610AQHnAwcbcE7KDg"
   }
  },
  "attempts": {
@@ -342,6 +349,10 @@
   "P19": {
    "count": 1,
    "last": "2026-12-12T14:12:13+05:30"
+  },
+  "O6": {
+   "count": 1,
+   "last": "2026-12-13T19:12:15+05:30"
   }
  }
 }
